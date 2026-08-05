@@ -110,6 +110,4 @@ GitHub: https://github.com/istiakahasan
 
 ---
 
-## 📄 License
 
-This project is created for learning and educational purposes.
